@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap');
+
+* { box-sizing: border-box; }
+html { min-width: 320px; min-height: 100%; background: #f7f8f5; }
+body { min-width: 320px; min-height: 100vh; margin: 0; color: #25342e; font-family: 'DM Sans', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+button, input { font: inherit; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid #77916d; outline-offset: 3px; }
+::selection { color: #243d32; background: #dce6d5; }
